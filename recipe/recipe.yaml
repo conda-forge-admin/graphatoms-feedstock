@@ -1,5 +1,5 @@
 context:
-  version: "4.0.0"
+  version: "4.1.0"
   python_min: "3.12"
 
 package:
@@ -8,12 +8,12 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/GraphAtoms/releases/download/v${{ version }}/graphatoms-${{ version }}.tar.gz
-  sha256: ce8d3224b5a88b35b8769ec6646537eb28b8e83f463fa4606fd35df7bf93e054
+  sha256: 7c515e3988fc870ea1028984430f1bb508c7ad69a552a7f04130bb2d338e2db5
 
 build:
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
